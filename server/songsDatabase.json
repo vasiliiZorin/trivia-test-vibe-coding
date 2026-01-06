@@ -1,0 +1,1707 @@
+{
+  "totalSongs": 100,
+  "version": "1.0.0",
+  "lastUpdated": "2026-01-05",
+  "songs": [
+    {
+      "id": "song-001",
+      "artist": "The Weeknd",
+      "title": "Blinding Lights",
+      "year": 2020,
+      "album": "After Hours",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-001/3-notes.mp3",
+        "5notes": "/audio/midi/song-001/5-notes.mp3",
+        "10notes": "/audio/midi/song-001/10-notes.mp3",
+        "15notes": "/audio/midi/song-001/15-notes.mp3",
+        "20notes": "/audio/midi/song-001/20-notes.mp3"
+      },
+      "artistVariations": ["The Weeknd", "Weeknd"],
+      "titleVariations": ["Blinding Lights"]
+    },
+    {
+      "id": "song-002",
+      "artist": "Ed Sheeran",
+      "title": "Shape of You",
+      "year": 2017,
+      "album": "÷ (Divide)",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-002/3-notes.mp3",
+        "5notes": "/audio/midi/song-002/5-notes.mp3",
+        "10notes": "/audio/midi/song-002/10-notes.mp3",
+        "15notes": "/audio/midi/song-002/15-notes.mp3",
+        "20notes": "/audio/midi/song-002/20-notes.mp3"
+      },
+      "artistVariations": ["Ed Sheeran", "Sheeran"],
+      "titleVariations": ["Shape of You", "Shape Of You"]
+    },
+    {
+      "id": "song-003",
+      "artist": "Taylor Swift",
+      "title": "Anti-Hero",
+      "year": 2022,
+      "album": "Midnights",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-003/3-notes.mp3",
+        "5notes": "/audio/midi/song-003/5-notes.mp3",
+        "10notes": "/audio/midi/song-003/10-notes.mp3",
+        "15notes": "/audio/midi/song-003/15-notes.mp3",
+        "20notes": "/audio/midi/song-003/20-notes.mp3"
+      },
+      "artistVariations": ["Taylor Swift", "T Swift", "Swift"],
+      "titleVariations": ["Anti-Hero", "Anti Hero", "Antihero"]
+    },
+    {
+      "id": "song-004",
+      "artist": "Billie Eilish",
+      "title": "Bad Guy",
+      "year": 2019,
+      "album": "When We All Fall Asleep, Where Do We Go?",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-004/3-notes.mp3",
+        "5notes": "/audio/midi/song-004/5-notes.mp3",
+        "10notes": "/audio/midi/song-004/10-notes.mp3",
+        "15notes": "/audio/midi/song-004/15-notes.mp3",
+        "20notes": "/audio/midi/song-004/20-notes.mp3"
+      },
+      "artistVariations": ["Billie Eilish", "Eilish"],
+      "titleVariations": ["Bad Guy", "bad guy"]
+    },
+    {
+      "id": "song-005",
+      "artist": "Dua Lipa",
+      "title": "Levitating",
+      "year": 2020,
+      "album": "Future Nostalgia",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-005/3-notes.mp3",
+        "5notes": "/audio/midi/song-005/5-notes.mp3",
+        "10notes": "/audio/midi/song-005/10-notes.mp3",
+        "15notes": "/audio/midi/song-005/15-notes.mp3",
+        "20notes": "/audio/midi/song-005/20-notes.mp3"
+      },
+      "artistVariations": ["Dua Lipa", "Lipa"],
+      "titleVariations": ["Levitating"]
+    },
+    {
+      "id": "song-006",
+      "artist": "Harry Styles",
+      "title": "As It Was",
+      "year": 2022,
+      "album": "Harry's House",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-006/3-notes.mp3",
+        "5notes": "/audio/midi/song-006/5-notes.mp3",
+        "10notes": "/audio/midi/song-006/10-notes.mp3",
+        "15notes": "/audio/midi/song-006/15-notes.mp3",
+        "20notes": "/audio/midi/song-006/20-notes.mp3"
+      },
+      "artistVariations": ["Harry Styles", "Styles"],
+      "titleVariations": ["As It Was"]
+    },
+    {
+      "id": "song-007",
+      "artist": "Adele",
+      "title": "Rolling in the Deep",
+      "year": 2010,
+      "album": "21",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-007/3-notes.mp3",
+        "5notes": "/audio/midi/song-007/5-notes.mp3",
+        "10notes": "/audio/midi/song-007/10-notes.mp3",
+        "15notes": "/audio/midi/song-007/15-notes.mp3",
+        "20notes": "/audio/midi/song-007/20-notes.mp3"
+      },
+      "artistVariations": ["Adele"],
+      "titleVariations": ["Rolling in the Deep", "Rolling In The Deep"]
+    },
+    {
+      "id": "song-008",
+      "artist": "Bruno Mars",
+      "title": "Uptown Funk",
+      "year": 2014,
+      "album": "Uptown Special",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-008/3-notes.mp3",
+        "5notes": "/audio/midi/song-008/5-notes.mp3",
+        "10notes": "/audio/midi/song-008/10-notes.mp3",
+        "15notes": "/audio/midi/song-008/15-notes.mp3",
+        "20notes": "/audio/midi/song-008/20-notes.mp3"
+      },
+      "artistVariations": ["Bruno Mars", "Mark Ronson", "Ronson", "Mars"],
+      "titleVariations": ["Uptown Funk"]
+    },
+    {
+      "id": "song-009",
+      "artist": "Ariana Grande",
+      "title": "Thank U, Next",
+      "year": 2018,
+      "album": "Thank U, Next",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-009/3-notes.mp3",
+        "5notes": "/audio/midi/song-009/5-notes.mp3",
+        "10notes": "/audio/midi/song-009/10-notes.mp3",
+        "15notes": "/audio/midi/song-009/15-notes.mp3",
+        "20notes": "/audio/midi/song-009/20-notes.mp3"
+      },
+      "artistVariations": ["Ariana Grande", "Grande"],
+      "titleVariations": ["Thank U, Next", "Thank U Next", "thank u next"]
+    },
+    {
+      "id": "song-010",
+      "artist": "Post Malone",
+      "title": "Circles",
+      "year": 2019,
+      "album": "Hollywood's Bleeding",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-010/3-notes.mp3",
+        "5notes": "/audio/midi/song-010/5-notes.mp3",
+        "10notes": "/audio/midi/song-010/10-notes.mp3",
+        "15notes": "/audio/midi/song-010/15-notes.mp3",
+        "20notes": "/audio/midi/song-010/20-notes.mp3"
+      },
+      "artistVariations": ["Post Malone", "Malone"],
+      "titleVariations": ["Circles"]
+    },
+    {
+      "id": "song-011",
+      "artist": "Olivia Rodrigo",
+      "title": "drivers license",
+      "year": 2021,
+      "album": "SOUR",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-011/3-notes.mp3",
+        "5notes": "/audio/midi/song-011/5-notes.mp3",
+        "10notes": "/audio/midi/song-011/10-notes.mp3",
+        "15notes": "/audio/midi/song-011/15-notes.mp3",
+        "20notes": "/audio/midi/song-011/20-notes.mp3"
+      },
+      "artistVariations": ["Olivia Rodrigo", "Rodrigo"],
+      "titleVariations": ["drivers license", "Drivers License", "driver's license"]
+    },
+    {
+      "id": "song-012",
+      "artist": "Justin Bieber",
+      "title": "Sorry",
+      "year": 2015,
+      "album": "Purpose",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-012/3-notes.mp3",
+        "5notes": "/audio/midi/song-012/5-notes.mp3",
+        "10notes": "/audio/midi/song-012/10-notes.mp3",
+        "15notes": "/audio/midi/song-012/15-notes.mp3",
+        "20notes": "/audio/midi/song-012/20-notes.mp3"
+      },
+      "artistVariations": ["Justin Bieber", "Bieber"],
+      "titleVariations": ["Sorry"]
+    },
+    {
+      "id": "song-013",
+      "artist": "Drake",
+      "title": "One Dance",
+      "year": 2016,
+      "album": "Views",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-013/3-notes.mp3",
+        "5notes": "/audio/midi/song-013/5-notes.mp3",
+        "10notes": "/audio/midi/song-013/10-notes.mp3",
+        "15notes": "/audio/midi/song-013/15-notes.mp3",
+        "20notes": "/audio/midi/song-013/20-notes.mp3"
+      },
+      "artistVariations": ["Drake"],
+      "titleVariations": ["One Dance"]
+    },
+    {
+      "id": "song-014",
+      "artist": "Lady Gaga",
+      "title": "Shallow",
+      "year": 2018,
+      "album": "A Star Is Born",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-014/3-notes.mp3",
+        "5notes": "/audio/midi/song-014/5-notes.mp3",
+        "10notes": "/audio/midi/song-014/10-notes.mp3",
+        "15notes": "/audio/midi/song-014/15-notes.mp3",
+        "20notes": "/audio/midi/song-014/20-notes.mp3"
+      },
+      "artistVariations": ["Lady Gaga", "Gaga", "Bradley Cooper"],
+      "titleVariations": ["Shallow"]
+    },
+    {
+      "id": "song-015",
+      "artist": "Katy Perry",
+      "title": "Roar",
+      "year": 2013,
+      "album": "Prism",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-015/3-notes.mp3",
+        "5notes": "/audio/midi/song-015/5-notes.mp3",
+        "10notes": "/audio/midi/song-015/10-notes.mp3",
+        "15notes": "/audio/midi/song-015/15-notes.mp3",
+        "20notes": "/audio/midi/song-015/20-notes.mp3"
+      },
+      "artistVariations": ["Katy Perry", "Perry"],
+      "titleVariations": ["Roar"]
+    },
+    {
+      "id": "song-016",
+      "artist": "Rihanna",
+      "title": "We Found Love",
+      "year": 2011,
+      "album": "Talk That Talk",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-016/3-notes.mp3",
+        "5notes": "/audio/midi/song-016/5-notes.mp3",
+        "10notes": "/audio/midi/song-016/10-notes.mp3",
+        "15notes": "/audio/midi/song-016/15-notes.mp3",
+        "20notes": "/audio/midi/song-016/20-notes.mp3"
+      },
+      "artistVariations": ["Rihanna", "Calvin Harris"],
+      "titleVariations": ["We Found Love"]
+    },
+    {
+      "id": "song-017",
+      "artist": "Pharrell Williams",
+      "title": "Happy",
+      "year": 2013,
+      "album": "Girl",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-017/3-notes.mp3",
+        "5notes": "/audio/midi/song-017/5-notes.mp3",
+        "10notes": "/audio/midi/song-017/10-notes.mp3",
+        "15notes": "/audio/midi/song-017/15-notes.mp3",
+        "20notes": "/audio/midi/song-017/20-notes.mp3"
+      },
+      "artistVariations": ["Pharrell Williams", "Pharrell"],
+      "titleVariations": ["Happy"]
+    },
+    {
+      "id": "song-018",
+      "artist": "LMFAO",
+      "title": "Party Rock Anthem",
+      "year": 2011,
+      "album": "Sorry for Party Rocking",
+      "genre": "Electronic",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-018/3-notes.mp3",
+        "5notes": "/audio/midi/song-018/5-notes.mp3",
+        "10notes": "/audio/midi/song-018/10-notes.mp3",
+        "15notes": "/audio/midi/song-018/15-notes.mp3",
+        "20notes": "/audio/midi/song-018/20-notes.mp3"
+      },
+      "artistVariations": ["LMFAO", "L M F A O"],
+      "titleVariations": ["Party Rock Anthem"]
+    },
+    {
+      "id": "song-019",
+      "artist": "Maroon 5",
+      "title": "Moves Like Jagger",
+      "year": 2011,
+      "album": "Hands All Over",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-019/3-notes.mp3",
+        "5notes": "/audio/midi/song-019/5-notes.mp3",
+        "10notes": "/audio/midi/song-019/10-notes.mp3",
+        "15notes": "/audio/midi/song-019/15-notes.mp3",
+        "20notes": "/audio/midi/song-019/20-notes.mp3"
+      },
+      "artistVariations": ["Maroon 5", "Maroon Five"],
+      "titleVariations": ["Moves Like Jagger"]
+    },
+    {
+      "id": "song-020",
+      "artist": "Sam Smith",
+      "title": "Stay With Me",
+      "year": 2014,
+      "album": "In the Lonely Hour",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-020/3-notes.mp3",
+        "5notes": "/audio/midi/song-020/5-notes.mp3",
+        "10notes": "/audio/midi/song-020/10-notes.mp3",
+        "15notes": "/audio/midi/song-020/15-notes.mp3",
+        "20notes": "/audio/midi/song-020/20-notes.mp3"
+      },
+      "artistVariations": ["Sam Smith", "Smith"],
+      "titleVariations": ["Stay With Me", "Stay with Me"]
+    },
+    {
+      "id": "song-021",
+      "artist": "Meghan Trainor",
+      "title": "All About That Bass",
+      "year": 2014,
+      "album": "Title",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-021/3-notes.mp3",
+        "5notes": "/audio/midi/song-021/5-notes.mp3",
+        "10notes": "/audio/midi/song-021/10-notes.mp3",
+        "15notes": "/audio/midi/song-021/15-notes.mp3",
+        "20notes": "/audio/midi/song-021/20-notes.mp3"
+      },
+      "artistVariations": ["Meghan Trainor", "Trainor"],
+      "titleVariations": ["All About That Bass"]
+    },
+    {
+      "id": "song-022",
+      "artist": "Imagine Dragons",
+      "title": "Radioactive",
+      "year": 2012,
+      "album": "Night Visions",
+      "genre": "Rock",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-022/3-notes.mp3",
+        "5notes": "/audio/midi/song-022/5-notes.mp3",
+        "10notes": "/audio/midi/song-022/10-notes.mp3",
+        "15notes": "/audio/midi/song-022/15-notes.mp3",
+        "20notes": "/audio/midi/song-022/20-notes.mp3"
+      },
+      "artistVariations": ["Imagine Dragons"],
+      "titleVariations": ["Radioactive"]
+    },
+    {
+      "id": "song-023",
+      "artist": "Gotye",
+      "title": "Somebody That I Used to Know",
+      "year": 2011,
+      "album": "Making Mirrors",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-023/3-notes.mp3",
+        "5notes": "/audio/midi/song-023/5-notes.mp3",
+        "10notes": "/audio/midi/song-023/10-notes.mp3",
+        "15notes": "/audio/midi/song-023/15-notes.mp3",
+        "20notes": "/audio/midi/song-023/20-notes.mp3"
+      },
+      "artistVariations": ["Gotye", "Kimbra"],
+      "titleVariations": ["Somebody That I Used to Know", "Somebody That I Used To Know"]
+    },
+    {
+      "id": "song-024",
+      "artist": "Carly Rae Jepsen",
+      "title": "Call Me Maybe",
+      "year": 2011,
+      "album": "Kiss",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-024/3-notes.mp3",
+        "5notes": "/audio/midi/song-024/5-notes.mp3",
+        "10notes": "/audio/midi/song-024/10-notes.mp3",
+        "15notes": "/audio/midi/song-024/15-notes.mp3",
+        "20notes": "/audio/midi/song-024/20-notes.mp3"
+      },
+      "artistVariations": ["Carly Rae Jepsen", "Jepsen"],
+      "titleVariations": ["Call Me Maybe"]
+    },
+    {
+      "id": "song-025",
+      "artist": "PSY",
+      "title": "Gangnam Style",
+      "year": 2012,
+      "album": "Psy 6 (Six Rules), Part 1",
+      "genre": "K-Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-025/3-notes.mp3",
+        "5notes": "/audio/midi/song-025/5-notes.mp3",
+        "10notes": "/audio/midi/song-025/10-notes.mp3",
+        "15notes": "/audio/midi/song-025/15-notes.mp3",
+        "20notes": "/audio/midi/song-025/20-notes.mp3"
+      },
+      "artistVariations": ["PSY", "Psy"],
+      "titleVariations": ["Gangnam Style"]
+    },
+    {
+      "id": "song-026",
+      "artist": "Shawn Mendes",
+      "title": "Stitches",
+      "year": 2015,
+      "album": "Handwritten",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-026/3-notes.mp3",
+        "5notes": "/audio/midi/song-026/5-notes.mp3",
+        "10notes": "/audio/midi/song-026/10-notes.mp3",
+        "15notes": "/audio/midi/song-026/15-notes.mp3",
+        "20notes": "/audio/midi/song-026/20-notes.mp3"
+      },
+      "artistVariations": ["Shawn Mendes", "Mendes"],
+      "titleVariations": ["Stitches"]
+    },
+    {
+      "id": "song-027",
+      "artist": "Camila Cabello",
+      "title": "Havana",
+      "year": 2017,
+      "album": "Camila",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-027/3-notes.mp3",
+        "5notes": "/audio/midi/song-027/5-notes.mp3",
+        "10notes": "/audio/midi/song-027/10-notes.mp3",
+        "15notes": "/audio/midi/song-027/15-notes.mp3",
+        "20notes": "/audio/midi/song-027/20-notes.mp3"
+      },
+      "artistVariations": ["Camila Cabello", "Cabello"],
+      "titleVariations": ["Havana"]
+    },
+    {
+      "id": "song-028",
+      "artist": "Charlie Puth",
+      "title": "See You Again",
+      "year": 2015,
+      "album": "Furious 7",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-028/3-notes.mp3",
+        "5notes": "/audio/midi/song-028/5-notes.mp3",
+        "10notes": "/audio/midi/song-028/10-notes.mp3",
+        "15notes": "/audio/midi/song-028/15-notes.mp3",
+        "20notes": "/audio/midi/song-028/20-notes.mp3"
+      },
+      "artistVariations": ["Charlie Puth", "Puth", "Wiz Khalifa"],
+      "titleVariations": ["See You Again"]
+    },
+    {
+      "id": "song-029",
+      "artist": "Avicii",
+      "title": "Wake Me Up",
+      "year": 2013,
+      "album": "True",
+      "genre": "Electronic",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-029/3-notes.mp3",
+        "5notes": "/audio/midi/song-029/5-notes.mp3",
+        "10notes": "/audio/midi/song-029/10-notes.mp3",
+        "15notes": "/audio/midi/song-029/15-notes.mp3",
+        "20notes": "/audio/midi/song-029/20-notes.mp3"
+      },
+      "artistVariations": ["Avicii"],
+      "titleVariations": ["Wake Me Up"]
+    },
+    {
+      "id": "song-030",
+      "artist": "Lorde",
+      "title": "Royals",
+      "year": 2013,
+      "album": "Pure Heroine",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-030/3-notes.mp3",
+        "5notes": "/audio/midi/song-030/5-notes.mp3",
+        "10notes": "/audio/midi/song-030/10-notes.mp3",
+        "15notes": "/audio/midi/song-030/15-notes.mp3",
+        "20notes": "/audio/midi/song-030/20-notes.mp3"
+      },
+      "artistVariations": ["Lorde"],
+      "titleVariations": ["Royals"]
+    },
+    {
+      "id": "song-031",
+      "artist": "OneRepublic",
+      "title": "Counting Stars",
+      "year": 2013,
+      "album": "Native",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-031/3-notes.mp3",
+        "5notes": "/audio/midi/song-031/5-notes.mp3",
+        "10notes": "/audio/midi/song-031/10-notes.mp3",
+        "15notes": "/audio/midi/song-031/15-notes.mp3",
+        "20notes": "/audio/midi/song-031/20-notes.mp3"
+      },
+      "artistVariations": ["OneRepublic", "One Republic"],
+      "titleVariations": ["Counting Stars"]
+    },
+    {
+      "id": "song-032",
+      "artist": "Jason Derulo",
+      "title": "Wiggle",
+      "year": 2014,
+      "album": "Talk Dirty",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-032/3-notes.mp3",
+        "5notes": "/audio/midi/song-032/5-notes.mp3",
+        "10notes": "/audio/midi/song-032/10-notes.mp3",
+        "15notes": "/audio/midi/song-032/15-notes.mp3",
+        "20notes": "/audio/midi/song-032/20-notes.mp3"
+      },
+      "artistVariations": ["Jason Derulo", "Derulo", "Snoop Dogg"],
+      "titleVariations": ["Wiggle"]
+    },
+    {
+      "id": "song-033",
+      "artist": "Halsey",
+      "title": "Without Me",
+      "year": 2018,
+      "album": "Manic",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-033/3-notes.mp3",
+        "5notes": "/audio/midi/song-033/5-notes.mp3",
+        "10notes": "/audio/midi/song-033/10-notes.mp3",
+        "15notes": "/audio/midi/song-033/15-notes.mp3",
+        "20notes": "/audio/midi/song-033/20-notes.mp3"
+      },
+      "artistVariations": ["Halsey"],
+      "titleVariations": ["Without Me"]
+    },
+    {
+      "id": "song-034",
+      "artist": "Sia",
+      "title": "Chandelier",
+      "year": 2014,
+      "album": "1000 Forms of Fear",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-034/3-notes.mp3",
+        "5notes": "/audio/midi/song-034/5-notes.mp3",
+        "10notes": "/audio/midi/song-034/10-notes.mp3",
+        "15notes": "/audio/midi/song-034/15-notes.mp3",
+        "20notes": "/audio/midi/song-034/20-notes.mp3"
+      },
+      "artistVariations": ["Sia"],
+      "titleVariations": ["Chandelier"]
+    },
+    {
+      "id": "song-035",
+      "artist": "Lizzo",
+      "title": "Truth Hurts",
+      "year": 2017,
+      "album": "Cuz I Love You",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-035/3-notes.mp3",
+        "5notes": "/audio/midi/song-035/5-notes.mp3",
+        "10notes": "/audio/midi/song-035/10-notes.mp3",
+        "15notes": "/audio/midi/song-035/15-notes.mp3",
+        "20notes": "/audio/midi/song-035/20-notes.mp3"
+      },
+      "artistVariations": ["Lizzo"],
+      "titleVariations": ["Truth Hurts"]
+    },
+    {
+      "id": "song-036",
+      "artist": "Lewis Capaldi",
+      "title": "Someone You Loved",
+      "year": 2018,
+      "album": "Divinely Uninspired to a Hellish Extent",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-036/3-notes.mp3",
+        "5notes": "/audio/midi/song-036/5-notes.mp3",
+        "10notes": "/audio/midi/song-036/10-notes.mp3",
+        "15notes": "/audio/midi/song-036/15-notes.mp3",
+        "20notes": "/audio/midi/song-036/20-notes.mp3"
+      },
+      "artistVariations": ["Lewis Capaldi", "Capaldi"],
+      "titleVariations": ["Someone You Loved"]
+    },
+    {
+      "id": "song-037",
+      "artist": "Tones and I",
+      "title": "Dance Monkey",
+      "year": 2019,
+      "album": "The Kids Are Coming",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-037/3-notes.mp3",
+        "5notes": "/audio/midi/song-037/5-notes.mp3",
+        "10notes": "/audio/midi/song-037/10-notes.mp3",
+        "15notes": "/audio/midi/song-037/15-notes.mp3",
+        "20notes": "/audio/midi/song-037/20-notes.mp3"
+      },
+      "artistVariations": ["Tones and I", "Tones And I"],
+      "titleVariations": ["Dance Monkey"]
+    },
+    {
+      "id": "song-038",
+      "artist": "Marshmello",
+      "title": "Happier",
+      "year": 2018,
+      "album": "Single",
+      "genre": "Electronic",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-038/3-notes.mp3",
+        "5notes": "/audio/midi/song-038/5-notes.mp3",
+        "10notes": "/audio/midi/song-038/10-notes.mp3",
+        "15notes": "/audio/midi/song-038/15-notes.mp3",
+        "20notes": "/audio/midi/song-038/20-notes.mp3"
+      },
+      "artistVariations": ["Marshmello", "Bastille"],
+      "titleVariations": ["Happier"]
+    },
+    {
+      "id": "song-039",
+      "artist": "Miley Cyrus",
+      "title": "Wrecking Ball",
+      "year": 2013,
+      "album": "Bangerz",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-039/3-notes.mp3",
+        "5notes": "/audio/midi/song-039/5-notes.mp3",
+        "10notes": "/audio/midi/song-039/10-notes.mp3",
+        "15notes": "/audio/midi/song-039/15-notes.mp3",
+        "20notes": "/audio/midi/song-039/20-notes.mp3"
+      },
+      "artistVariations": ["Miley Cyrus", "Cyrus"],
+      "titleVariations": ["Wrecking Ball"]
+    },
+    {
+      "id": "song-040",
+      "artist": "Khalid",
+      "title": "Location",
+      "year": 2016,
+      "album": "American Teen",
+      "genre": "R&B",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-040/3-notes.mp3",
+        "5notes": "/audio/midi/song-040/5-notes.mp3",
+        "10notes": "/audio/midi/song-040/10-notes.mp3",
+        "15notes": "/audio/midi/song-040/15-notes.mp3",
+        "20notes": "/audio/midi/song-040/20-notes.mp3"
+      },
+      "artistVariations": ["Khalid"],
+      "titleVariations": ["Location"]
+    },
+    {
+      "id": "song-041",
+      "artist": "Selena Gomez",
+      "title": "Lose You to Love Me",
+      "year": 2019,
+      "album": "Rare",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-041/3-notes.mp3",
+        "5notes": "/audio/midi/song-041/5-notes.mp3",
+        "10notes": "/audio/midi/song-041/10-notes.mp3",
+        "15notes": "/audio/midi/song-041/15-notes.mp3",
+        "20notes": "/audio/midi/song-041/20-notes.mp3"
+      },
+      "artistVariations": ["Selena Gomez", "Gomez"],
+      "titleVariations": ["Lose You to Love Me", "Lose You To Love Me"]
+    },
+    {
+      "id": "song-042",
+      "artist": "Maroon 5",
+      "title": "Girls Like You",
+      "year": 2018,
+      "album": "Red Pill Blues",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-042/3-notes.mp3",
+        "5notes": "/audio/midi/song-042/5-notes.mp3",
+        "10notes": "/audio/midi/song-042/10-notes.mp3",
+        "15notes": "/audio/midi/song-042/15-notes.mp3",
+        "20notes": "/audio/midi/song-042/20-notes.mp3"
+      },
+      "artistVariations": ["Maroon 5", "Maroon Five", "Cardi B"],
+      "titleVariations": ["Girls Like You"]
+    },
+    {
+      "id": "song-043",
+      "artist": "Panic! at the Disco",
+      "title": "High Hopes",
+      "year": 2018,
+      "album": "Pray for the Wicked",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-043/3-notes.mp3",
+        "5notes": "/audio/midi/song-043/5-notes.mp3",
+        "10notes": "/audio/midi/song-043/10-notes.mp3",
+        "15notes": "/audio/midi/song-043/15-notes.mp3",
+        "20notes": "/audio/midi/song-043/20-notes.mp3"
+      },
+      "artistVariations": ["Panic! at the Disco", "Panic at the Disco", "Panic"],
+      "titleVariations": ["High Hopes"]
+    },
+    {
+      "id": "song-044",
+      "artist": "Clean Bandit",
+      "title": "Rather Be",
+      "year": 2014,
+      "album": "New Eyes",
+      "genre": "Electronic",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-044/3-notes.mp3",
+        "5notes": "/audio/midi/song-044/5-notes.mp3",
+        "10notes": "/audio/midi/song-044/10-notes.mp3",
+        "15notes": "/audio/midi/song-044/15-notes.mp3",
+        "20notes": "/audio/midi/song-044/20-notes.mp3"
+      },
+      "artistVariations": ["Clean Bandit", "Jess Glynne"],
+      "titleVariations": ["Rather Be"]
+    },
+    {
+      "id": "song-045",
+      "artist": "Zedd",
+      "title": "Clarity",
+      "year": 2012,
+      "album": "Clarity",
+      "genre": "Electronic",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-045/3-notes.mp3",
+        "5notes": "/audio/midi/song-045/5-notes.mp3",
+        "10notes": "/audio/midi/song-045/10-notes.mp3",
+        "15notes": "/audio/midi/song-045/15-notes.mp3",
+        "20notes": "/audio/midi/song-045/20-notes.mp3"
+      },
+      "artistVariations": ["Zedd", "Foxes"],
+      "titleVariations": ["Clarity"]
+    },
+    {
+      "id": "song-046",
+      "artist": "The Chainsmokers",
+      "title": "Closer",
+      "year": 2016,
+      "album": "Collage",
+      "genre": "Electronic",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-046/3-notes.mp3",
+        "5notes": "/audio/midi/song-046/5-notes.mp3",
+        "10notes": "/audio/midi/song-046/10-notes.mp3",
+        "15notes": "/audio/midi/song-046/15-notes.mp3",
+        "20notes": "/audio/midi/song-046/20-notes.mp3"
+      },
+      "artistVariations": ["The Chainsmokers", "Chainsmokers", "Halsey"],
+      "titleVariations": ["Closer"]
+    },
+    {
+      "id": "song-047",
+      "artist": "Coldplay",
+      "title": "Viva la Vida",
+      "year": 2010,
+      "album": "Viva la Vida",
+      "genre": "Rock",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-047/3-notes.mp3",
+        "5notes": "/audio/midi/song-047/5-notes.mp3",
+        "10notes": "/audio/midi/song-047/10-notes.mp3",
+        "15notes": "/audio/midi/song-047/15-notes.mp3",
+        "20notes": "/audio/midi/song-047/20-notes.mp3"
+      },
+      "artistVariations": ["Coldplay"],
+      "titleVariations": ["Viva la Vida", "Viva La Vida"]
+    },
+    {
+      "id": "song-048",
+      "artist": "Daft Punk",
+      "title": "Get Lucky",
+      "year": 2013,
+      "album": "Random Access Memories",
+      "genre": "Electronic",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-048/3-notes.mp3",
+        "5notes": "/audio/midi/song-048/5-notes.mp3",
+        "10notes": "/audio/midi/song-048/10-notes.mp3",
+        "15notes": "/audio/midi/song-048/15-notes.mp3",
+        "20notes": "/audio/midi/song-048/20-notes.mp3"
+      },
+      "artistVariations": ["Daft Punk", "Pharrell Williams"],
+      "titleVariations": ["Get Lucky"]
+    },
+    {
+      "id": "song-049",
+      "artist": "David Guetta",
+      "title": "Titanium",
+      "year": 2011,
+      "album": "Nothing but the Beat",
+      "genre": "Electronic",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-049/3-notes.mp3",
+        "5notes": "/audio/midi/song-049/5-notes.mp3",
+        "10notes": "/audio/midi/song-049/10-notes.mp3",
+        "15notes": "/audio/midi/song-049/15-notes.mp3",
+        "20notes": "/audio/midi/song-049/20-notes.mp3"
+      },
+      "artistVariations": ["David Guetta", "Guetta", "Sia"],
+      "titleVariations": ["Titanium"]
+    },
+    {
+      "id": "song-050",
+      "artist": "Pitbull",
+      "title": "Give Me Everything",
+      "year": 2011,
+      "album": "Planet Pit",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-050/3-notes.mp3",
+        "5notes": "/audio/midi/song-050/5-notes.mp3",
+        "10notes": "/audio/midi/song-050/10-notes.mp3",
+        "15notes": "/audio/midi/song-050/15-notes.mp3",
+        "20notes": "/audio/midi/song-050/20-notes.mp3"
+      },
+      "artistVariations": ["Pitbull", "Ne-Yo", "Afrojack", "Nayer"],
+      "titleVariations": ["Give Me Everything"]
+    },
+    {
+      "id": "song-051",
+      "artist": "Twenty One Pilots",
+      "title": "Stressed Out",
+      "year": 2015,
+      "album": "Blurryface",
+      "genre": "Alternative",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-051/3-notes.mp3",
+        "5notes": "/audio/midi/song-051/5-notes.mp3",
+        "10notes": "/audio/midi/song-051/10-notes.mp3",
+        "15notes": "/audio/midi/song-051/15-notes.mp3",
+        "20notes": "/audio/midi/song-051/20-notes.mp3"
+      },
+      "artistVariations": ["Twenty One Pilots", "21 Pilots"],
+      "titleVariations": ["Stressed Out"]
+    },
+    {
+      "id": "song-052",
+      "artist": "Flo Rida",
+      "title": "Good Feeling",
+      "year": 2011,
+      "album": "Wild Ones",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-052/3-notes.mp3",
+        "5notes": "/audio/midi/song-052/5-notes.mp3",
+        "10notes": "/audio/midi/song-052/10-notes.mp3",
+        "15notes": "/audio/midi/song-052/15-notes.mp3",
+        "20notes": "/audio/midi/song-052/20-notes.mp3"
+      },
+      "artistVariations": ["Flo Rida", "Flo-Rida"],
+      "titleVariations": ["Good Feeling"]
+    },
+    {
+      "id": "song-053",
+      "artist": "Nicki Minaj",
+      "title": "Starships",
+      "year": 2012,
+      "album": "Pink Friday: Roman Reloaded",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-053/3-notes.mp3",
+        "5notes": "/audio/midi/song-053/5-notes.mp3",
+        "10notes": "/audio/midi/song-053/10-notes.mp3",
+        "15notes": "/audio/midi/song-053/15-notes.mp3",
+        "20notes": "/audio/midi/song-053/20-notes.mp3"
+      },
+      "artistVariations": ["Nicki Minaj", "Minaj"],
+      "titleVariations": ["Starships"]
+    },
+    {
+      "id": "song-054",
+      "artist": "5 Seconds of Summer",
+      "title": "She Looks So Perfect",
+      "year": 2014,
+      "album": "5 Seconds of Summer",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-054/3-notes.mp3",
+        "5notes": "/audio/midi/song-054/5-notes.mp3",
+        "10notes": "/audio/midi/song-054/10-notes.mp3",
+        "15notes": "/audio/midi/song-054/15-notes.mp3",
+        "20notes": "/audio/midi/song-054/20-notes.mp3"
+      },
+      "artistVariations": ["5 Seconds of Summer", "5SOS"],
+      "titleVariations": ["She Looks So Perfect"]
+    },
+    {
+      "id": "song-055",
+      "artist": "Ellie Goulding",
+      "title": "Love Me Like You Do",
+      "year": 2015,
+      "album": "Fifty Shades of Grey",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-055/3-notes.mp3",
+        "5notes": "/audio/midi/song-055/5-notes.mp3",
+        "10notes": "/audio/midi/song-055/10-notes.mp3",
+        "15notes": "/audio/midi/song-055/15-notes.mp3",
+        "20notes": "/audio/midi/song-055/20-notes.mp3"
+      },
+      "artistVariations": ["Ellie Goulding", "Goulding"],
+      "titleVariations": ["Love Me Like You Do"]
+    },
+    {
+      "id": "song-056",
+      "artist": "James Arthur",
+      "title": "Say You Won't Let Go",
+      "year": 2016,
+      "album": "Back from the Edge",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-056/3-notes.mp3",
+        "5notes": "/audio/midi/song-056/5-notes.mp3",
+        "10notes": "/audio/midi/song-056/10-notes.mp3",
+        "15notes": "/audio/midi/song-056/15-notes.mp3",
+        "20notes": "/audio/midi/song-056/20-notes.mp3"
+      },
+      "artistVariations": ["James Arthur", "Arthur"],
+      "titleVariations": ["Say You Won't Let Go", "Say You Wont Let Go"]
+    },
+    {
+      "id": "song-057",
+      "artist": "The Weeknd",
+      "title": "Can't Feel My Face",
+      "year": 2015,
+      "album": "Beauty Behind the Madness",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-057/3-notes.mp3",
+        "5notes": "/audio/midi/song-057/5-notes.mp3",
+        "10notes": "/audio/midi/song-057/10-notes.mp3",
+        "15notes": "/audio/midi/song-057/15-notes.mp3",
+        "20notes": "/audio/midi/song-057/20-notes.mp3"
+      },
+      "artistVariations": ["The Weeknd", "Weeknd"],
+      "titleVariations": ["Can't Feel My Face", "Cant Feel My Face"]
+    },
+    {
+      "id": "song-058",
+      "artist": "Kendrick Lamar",
+      "title": "HUMBLE.",
+      "year": 2017,
+      "album": "DAMN.",
+      "genre": "Hip-Hop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-058/3-notes.mp3",
+        "5notes": "/audio/midi/song-058/5-notes.mp3",
+        "10notes": "/audio/midi/song-058/10-notes.mp3",
+        "15notes": "/audio/midi/song-058/15-notes.mp3",
+        "20notes": "/audio/midi/song-058/20-notes.mp3"
+      },
+      "artistVariations": ["Kendrick Lamar", "Lamar"],
+      "titleVariations": ["HUMBLE.", "Humble", "HUMBLE"]
+    },
+    {
+      "id": "song-059",
+      "artist": "Childish Gambino",
+      "title": "This Is America",
+      "year": 2018,
+      "album": "Single",
+      "genre": "Hip-Hop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-059/3-notes.mp3",
+        "5notes": "/audio/midi/song-059/5-notes.mp3",
+        "10notes": "/audio/midi/song-059/10-notes.mp3",
+        "15notes": "/audio/midi/song-059/15-notes.mp3",
+        "20notes": "/audio/midi/song-059/20-notes.mp3"
+      },
+      "artistVariations": ["Childish Gambino", "Gambino", "Donald Glover"],
+      "titleVariations": ["This Is America", "This is America"]
+    },
+    {
+      "id": "song-060",
+      "artist": "Doja Cat",
+      "title": "Say So",
+      "year": 2019,
+      "album": "Hot Pink",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-060/3-notes.mp3",
+        "5notes": "/audio/midi/song-060/5-notes.mp3",
+        "10notes": "/audio/midi/song-060/10-notes.mp3",
+        "15notes": "/audio/midi/song-060/15-notes.mp3",
+        "20notes": "/audio/midi/song-060/20-notes.mp3"
+      },
+      "artistVariations": ["Doja Cat"],
+      "titleVariations": ["Say So"]
+    },
+    {
+      "id": "song-061",
+      "artist": "Megan Thee Stallion",
+      "title": "Savage",
+      "year": 2020,
+      "album": "Suga",
+      "genre": "Hip-Hop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-061/3-notes.mp3",
+        "5notes": "/audio/midi/song-061/5-notes.mp3",
+        "10notes": "/audio/midi/song-061/10-notes.mp3",
+        "15notes": "/audio/midi/song-061/15-notes.mp3",
+        "20notes": "/audio/midi/song-061/20-notes.mp3"
+      },
+      "artistVariations": ["Megan Thee Stallion", "Beyonce"],
+      "titleVariations": ["Savage"]
+    },
+    {
+      "id": "song-062",
+      "artist": "BTS",
+      "title": "Dynamite",
+      "year": 2020,
+      "album": "BE",
+      "genre": "K-Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-062/3-notes.mp3",
+        "5notes": "/audio/midi/song-062/5-notes.mp3",
+        "10notes": "/audio/midi/song-062/10-notes.mp3",
+        "15notes": "/audio/midi/song-062/15-notes.mp3",
+        "20notes": "/audio/midi/song-062/20-notes.mp3"
+      },
+      "artistVariations": ["BTS", "Bangtan Boys"],
+      "titleVariations": ["Dynamite"]
+    },
+    {
+      "id": "song-063",
+      "artist": "Lil Nas X",
+      "title": "Old Town Road",
+      "year": 2019,
+      "album": "7 EP",
+      "genre": "Country-Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-063/3-notes.mp3",
+        "5notes": "/audio/midi/song-063/5-notes.mp3",
+        "10notes": "/audio/midi/song-063/10-notes.mp3",
+        "15notes": "/audio/midi/song-063/15-notes.mp3",
+        "20notes": "/audio/midi/song-063/20-notes.mp3"
+      },
+      "artistVariations": ["Lil Nas X", "Billy Ray Cyrus"],
+      "titleVariations": ["Old Town Road"]
+    },
+    {
+      "id": "song-064",
+      "artist": "Roddy Ricch",
+      "title": "The Box",
+      "year": 2019,
+      "album": "Please Excuse Me for Being Antisocial",
+      "genre": "Hip-Hop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-064/3-notes.mp3",
+        "5notes": "/audio/midi/song-064/5-notes.mp3",
+        "10notes": "/audio/midi/song-064/10-notes.mp3",
+        "15notes": "/audio/midi/song-064/15-notes.mp3",
+        "20notes": "/audio/midi/song-064/20-notes.mp3"
+      },
+      "artistVariations": ["Roddy Ricch", "Roddy Rich"],
+      "titleVariations": ["The Box"]
+    },
+    {
+      "id": "song-065",
+      "artist": "24kGoldn",
+      "title": "Mood",
+      "year": 2020,
+      "album": "El Dorado",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-065/3-notes.mp3",
+        "5notes": "/audio/midi/song-065/5-notes.mp3",
+        "10notes": "/audio/midi/song-065/10-notes.mp3",
+        "15notes": "/audio/midi/song-065/15-notes.mp3",
+        "20notes": "/audio/midi/song-065/20-notes.mp3"
+      },
+      "artistVariations": ["24kGoldn", "24k Goldn", "iann dior"],
+      "titleVariations": ["Mood"]
+    },
+    {
+      "id": "song-066",
+      "artist": "Glass Animals",
+      "title": "Heat Waves",
+      "year": 2020,
+      "album": "Dreamland",
+      "genre": "Alternative",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-066/3-notes.mp3",
+        "5notes": "/audio/midi/song-066/5-notes.mp3",
+        "10notes": "/audio/midi/song-066/10-notes.mp3",
+        "15notes": "/audio/midi/song-066/15-notes.mp3",
+        "20notes": "/audio/midi/song-066/20-notes.mp3"
+      },
+      "artistVariations": ["Glass Animals"],
+      "titleVariations": ["Heat Waves", "Heatwaves"]
+    },
+    {
+      "id": "song-067",
+      "artist": "SZA",
+      "title": "Kill Bill",
+      "year": 2022,
+      "album": "SOS",
+      "genre": "R&B",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-067/3-notes.mp3",
+        "5notes": "/audio/midi/song-067/5-notes.mp3",
+        "10notes": "/audio/midi/song-067/10-notes.mp3",
+        "15notes": "/audio/midi/song-067/15-notes.mp3",
+        "20notes": "/audio/midi/song-067/20-notes.mp3"
+      },
+      "artistVariations": ["SZA"],
+      "titleVariations": ["Kill Bill"]
+    },
+    {
+      "id": "song-068",
+      "artist": "Miley Cyrus",
+      "title": "Flowers",
+      "year": 2023,
+      "album": "Endless Summer Vacation",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-068/3-notes.mp3",
+        "5notes": "/audio/midi/song-068/5-notes.mp3",
+        "10notes": "/audio/midi/song-068/10-notes.mp3",
+        "15notes": "/audio/midi/song-068/15-notes.mp3",
+        "20notes": "/audio/midi/song-068/20-notes.mp3"
+      },
+      "artistVariations": ["Miley Cyrus", "Cyrus"],
+      "titleVariations": ["Flowers"]
+    },
+    {
+      "id": "song-069",
+      "artist": "Sam Smith",
+      "title": "Unholy",
+      "year": 2022,
+      "album": "Gloria",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-069/3-notes.mp3",
+        "5notes": "/audio/midi/song-069/5-notes.mp3",
+        "10notes": "/audio/midi/song-069/10-notes.mp3",
+        "15notes": "/audio/midi/song-069/15-notes.mp3",
+        "20notes": "/audio/midi/song-069/20-notes.mp3"
+      },
+      "artistVariations": ["Sam Smith", "Smith", "Kim Petras"],
+      "titleVariations": ["Unholy"]
+    },
+    {
+      "id": "song-070",
+      "artist": "Joji",
+      "title": "Glimpse of Us",
+      "year": 2022,
+      "album": "Smithereens",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-070/3-notes.mp3",
+        "5notes": "/audio/midi/song-070/5-notes.mp3",
+        "10notes": "/audio/midi/song-070/10-notes.mp3",
+        "15notes": "/audio/midi/song-070/15-notes.mp3",
+        "20notes": "/audio/midi/song-070/20-notes.mp3"
+      },
+      "artistVariations": ["Joji"],
+      "titleVariations": ["Glimpse of Us"]
+    },
+    {
+      "id": "song-071",
+      "artist": "Steve Lacy",
+      "title": "Bad Habit",
+      "year": 2022,
+      "album": "Gemini Rights",
+      "genre": "Alternative",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-071/3-notes.mp3",
+        "5notes": "/audio/midi/song-071/5-notes.mp3",
+        "10notes": "/audio/midi/song-071/10-notes.mp3",
+        "15notes": "/audio/midi/song-071/15-notes.mp3",
+        "20notes": "/audio/midi/song-071/20-notes.mp3"
+      },
+      "artistVariations": ["Steve Lacy", "Lacy"],
+      "titleVariations": ["Bad Habit"]
+    },
+    {
+      "id": "song-072",
+      "artist": "Rema",
+      "title": "Calm Down",
+      "year": 2022,
+      "album": "Rave & Roses",
+      "genre": "Afrobeats",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-072/3-notes.mp3",
+        "5notes": "/audio/midi/song-072/5-notes.mp3",
+        "10notes": "/audio/midi/song-072/10-notes.mp3",
+        "15notes": "/audio/midi/song-072/15-notes.mp3",
+        "20notes": "/audio/midi/song-072/20-notes.mp3"
+      },
+      "artistVariations": ["Rema", "Selena Gomez"],
+      "titleVariations": ["Calm Down"]
+    },
+    {
+      "id": "song-073",
+      "artist": "Jack Harlow",
+      "title": "First Class",
+      "year": 2022,
+      "album": "Come Home the Kids Miss You",
+      "genre": "Hip-Hop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-073/3-notes.mp3",
+        "5notes": "/audio/midi/song-073/5-notes.mp3",
+        "10notes": "/audio/midi/song-073/10-notes.mp3",
+        "15notes": "/audio/midi/song-073/15-notes.mp3",
+        "20notes": "/audio/midi/song-073/20-notes.mp3"
+      },
+      "artistVariations": ["Jack Harlow", "Harlow"],
+      "titleVariations": ["First Class"]
+    },
+    {
+      "id": "song-074",
+      "artist": "Metro Boomin",
+      "title": "Creepin'",
+      "year": 2022,
+      "album": "Heroes & Villains",
+      "genre": "Hip-Hop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-074/3-notes.mp3",
+        "5notes": "/audio/midi/song-074/5-notes.mp3",
+        "10notes": "/audio/midi/song-074/10-notes.mp3",
+        "15notes": "/audio/midi/song-074/15-notes.mp3",
+        "20notes": "/audio/midi/song-074/20-notes.mp3"
+      },
+      "artistVariations": ["Metro Boomin", "The Weeknd", "21 Savage"],
+      "titleVariations": ["Creepin'", "Creepin"]
+    },
+    {
+      "id": "song-075",
+      "artist": "Tate McRae",
+      "title": "greedy",
+      "year": 2023,
+      "album": "THINK LATER",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-075/3-notes.mp3",
+        "5notes": "/audio/midi/song-075/5-notes.mp3",
+        "10notes": "/audio/midi/song-075/10-notes.mp3",
+        "15notes": "/audio/midi/song-075/15-notes.mp3",
+        "20notes": "/audio/midi/song-075/20-notes.mp3"
+      },
+      "artistVariations": ["Tate McRae", "McRae"],
+      "titleVariations": ["greedy", "Greedy"]
+    },
+    {
+      "id": "song-076",
+      "artist": "Benson Boone",
+      "title": "Beautiful Things",
+      "year": 2024,
+      "album": "Fireworks & Rollerblades",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-076/3-notes.mp3",
+        "5notes": "/audio/midi/song-076/5-notes.mp3",
+        "10notes": "/audio/midi/song-076/10-notes.mp3",
+        "15notes": "/audio/midi/song-076/15-notes.mp3",
+        "20notes": "/audio/midi/song-076/20-notes.mp3"
+      },
+      "artistVariations": ["Benson Boone", "Boone"],
+      "titleVariations": ["Beautiful Things"]
+    },
+    {
+      "id": "song-077",
+      "artist": "Sabrina Carpenter",
+      "title": "Espresso",
+      "year": 2024,
+      "album": "Short n' Sweet",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-077/3-notes.mp3",
+        "5notes": "/audio/midi/song-077/5-notes.mp3",
+        "10notes": "/audio/midi/song-077/10-notes.mp3",
+        "15notes": "/audio/midi/song-077/15-notes.mp3",
+        "20notes": "/audio/midi/song-077/20-notes.mp3"
+      },
+      "artistVariations": ["Sabrina Carpenter", "Carpenter"],
+      "titleVariations": ["Espresso"]
+    },
+    {
+      "id": "song-078",
+      "artist": "Beyoncé",
+      "title": "Texas Hold 'Em",
+      "year": 2024,
+      "album": "Cowboy Carter",
+      "genre": "Country-Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-078/3-notes.mp3",
+        "5notes": "/audio/midi/song-078/5-notes.mp3",
+        "10notes": "/audio/midi/song-078/10-notes.mp3",
+        "15notes": "/audio/midi/song-078/15-notes.mp3",
+        "20notes": "/audio/midi/song-078/20-notes.mp3"
+      },
+      "artistVariations": ["Beyoncé", "Beyonce"],
+      "titleVariations": ["Texas Hold 'Em", "Texas Hold Em"]
+    },
+    {
+      "id": "song-079",
+      "artist": "Billie Eilish",
+      "title": "What Was I Made For?",
+      "year": 2023,
+      "album": "Barbie",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-079/3-notes.mp3",
+        "5notes": "/audio/midi/song-079/5-notes.mp3",
+        "10notes": "/audio/midi/song-079/10-notes.mp3",
+        "15notes": "/audio/midi/song-079/15-notes.mp3",
+        "20notes": "/audio/midi/song-079/20-notes.mp3"
+      },
+      "artistVariations": ["Billie Eilish", "Eilish"],
+      "titleVariations": ["What Was I Made For?", "What Was I Made For"]
+    },
+    {
+      "id": "song-080",
+      "artist": "Dua Lipa",
+      "title": "Don't Start Now",
+      "year": 2019,
+      "album": "Future Nostalgia",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-080/3-notes.mp3",
+        "5notes": "/audio/midi/song-080/5-notes.mp3",
+        "10notes": "/audio/midi/song-080/10-notes.mp3",
+        "15notes": "/audio/midi/song-080/15-notes.mp3",
+        "20notes": "/audio/midi/song-080/20-notes.mp3"
+      },
+      "artistVariations": ["Dua Lipa", "Lipa"],
+      "titleVariations": ["Don't Start Now", "Dont Start Now"]
+    },
+    {
+      "id": "song-081",
+      "artist": "Post Malone",
+      "title": "Sunflower",
+      "year": 2018,
+      "album": "Spider-Man: Into the Spider-Verse",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-081/3-notes.mp3",
+        "5notes": "/audio/midi/song-081/5-notes.mp3",
+        "10notes": "/audio/midi/song-081/10-notes.mp3",
+        "15notes": "/audio/midi/song-081/15-notes.mp3",
+        "20notes": "/audio/midi/song-081/20-notes.mp3"
+      },
+      "artistVariations": ["Post Malone", "Malone", "Swae Lee"],
+      "titleVariations": ["Sunflower"]
+    },
+    {
+      "id": "song-082",
+      "artist": "Adele",
+      "title": "Easy On Me",
+      "year": 2021,
+      "album": "30",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-082/3-notes.mp3",
+        "5notes": "/audio/midi/song-082/5-notes.mp3",
+        "10notes": "/audio/midi/song-082/10-notes.mp3",
+        "15notes": "/audio/midi/song-082/15-notes.mp3",
+        "20notes": "/audio/midi/song-082/20-notes.mp3"
+      },
+      "artistVariations": ["Adele"],
+      "titleVariations": ["Easy On Me", "Easy on Me"]
+    },
+    {
+      "id": "song-083",
+      "artist": "The Kid LAROI",
+      "title": "Stay",
+      "year": 2021,
+      "album": "F*ck Love 3: Over You",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-083/3-notes.mp3",
+        "5notes": "/audio/midi/song-083/5-notes.mp3",
+        "10notes": "/audio/midi/song-083/10-notes.mp3",
+        "15notes": "/audio/midi/song-083/15-notes.mp3",
+        "20notes": "/audio/midi/song-083/20-notes.mp3"
+      },
+      "artistVariations": ["The Kid LAROI", "Justin Bieber"],
+      "titleVariations": ["Stay"]
+    },
+    {
+      "id": "song-084",
+      "artist": "Ed Sheeran",
+      "title": "Perfect",
+      "year": 2017,
+      "album": "÷ (Divide)",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-084/3-notes.mp3",
+        "5notes": "/audio/midi/song-084/5-notes.mp3",
+        "10notes": "/audio/midi/song-084/10-notes.mp3",
+        "15notes": "/audio/midi/song-084/15-notes.mp3",
+        "20notes": "/audio/midi/song-084/20-notes.mp3"
+      },
+      "artistVariations": ["Ed Sheeran", "Sheeran"],
+      "titleVariations": ["Perfect"]
+    },
+    {
+      "id": "song-085",
+      "artist": "Bruno Mars",
+      "title": "Just the Way You Are",
+      "year": 2010,
+      "album": "Doo-Wops & Hooligans",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-085/3-notes.mp3",
+        "5notes": "/audio/midi/song-085/5-notes.mp3",
+        "10notes": "/audio/midi/song-085/10-notes.mp3",
+        "15notes": "/audio/midi/song-085/15-notes.mp3",
+        "20notes": "/audio/midi/song-085/20-notes.mp3"
+      },
+      "artistVariations": ["Bruno Mars", "Mars"],
+      "titleVariations": ["Just the Way You Are"]
+    },
+    {
+      "id": "song-086",
+      "artist": "Eminem",
+      "title": "Love the Way You Lie",
+      "year": 2010,
+      "album": "Recovery",
+      "genre": "Hip-Hop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-086/3-notes.mp3",
+        "5notes": "/audio/midi/song-086/5-notes.mp3",
+        "10notes": "/audio/midi/song-086/10-notes.mp3",
+        "15notes": "/audio/midi/song-086/15-notes.mp3",
+        "20notes": "/audio/midi/song-086/20-notes.mp3"
+      },
+      "artistVariations": ["Eminem", "Rihanna"],
+      "titleVariations": ["Love the Way You Lie"]
+    },
+    {
+      "id": "song-087",
+      "artist": "Katy Perry",
+      "title": "Firework",
+      "year": 2010,
+      "album": "Teenage Dream",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-087/3-notes.mp3",
+        "5notes": "/audio/midi/song-087/5-notes.mp3",
+        "10notes": "/audio/midi/song-087/10-notes.mp3",
+        "15notes": "/audio/midi/song-087/15-notes.mp3",
+        "20notes": "/audio/midi/song-087/20-notes.mp3"
+      },
+      "artistVariations": ["Katy Perry", "Perry"],
+      "titleVariations": ["Firework"]
+    },
+    {
+      "id": "song-088",
+      "artist": "Lady Gaga",
+      "title": "Born This Way",
+      "year": 2011,
+      "album": "Born This Way",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-088/3-notes.mp3",
+        "5notes": "/audio/midi/song-088/5-notes.mp3",
+        "10notes": "/audio/midi/song-088/10-notes.mp3",
+        "15notes": "/audio/midi/song-088/15-notes.mp3",
+        "20notes": "/audio/midi/song-088/20-notes.mp3"
+      },
+      "artistVariations": ["Lady Gaga", "Gaga"],
+      "titleVariations": ["Born This Way"]
+    },
+    {
+      "id": "song-089",
+      "artist": "Bruno Mars",
+      "title": "Locked Out of Heaven",
+      "year": 2012,
+      "album": "Unorthodox Jukebox",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-089/3-notes.mp3",
+        "5notes": "/audio/midi/song-089/5-notes.mp3",
+        "10notes": "/audio/midi/song-089/10-notes.mp3",
+        "15notes": "/audio/midi/song-089/15-notes.mp3",
+        "20notes": "/audio/midi/song-089/20-notes.mp3"
+      },
+      "artistVariations": ["Bruno Mars", "Mars"],
+      "titleVariations": ["Locked Out of Heaven"]
+    },
+    {
+      "id": "song-090",
+      "artist": "Robin Thicke",
+      "title": "Blurred Lines",
+      "year": 2013,
+      "album": "Blurred Lines",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-090/3-notes.mp3",
+        "5notes": "/audio/midi/song-090/5-notes.mp3",
+        "10notes": "/audio/midi/song-090/10-notes.mp3",
+        "15notes": "/audio/midi/song-090/15-notes.mp3",
+        "20notes": "/audio/midi/song-090/20-notes.mp3"
+      },
+      "artistVariations": ["Robin Thicke", "Thicke", "Pharrell"],
+      "titleVariations": ["Blurred Lines"]
+    },
+    {
+      "id": "song-091",
+      "artist": "Rihanna",
+      "title": "Diamonds",
+      "year": 2012,
+      "album": "Unapologetic",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-091/3-notes.mp3",
+        "5notes": "/audio/midi/song-091/5-notes.mp3",
+        "10notes": "/audio/midi/song-091/10-notes.mp3",
+        "15notes": "/audio/midi/song-091/15-notes.mp3",
+        "20notes": "/audio/midi/song-091/20-notes.mp3"
+      },
+      "artistVariations": ["Rihanna"],
+      "titleVariations": ["Diamonds"]
+    },
+    {
+      "id": "song-092",
+      "artist": "Justin Timberlake",
+      "title": "Can't Stop the Feeling!",
+      "year": 2016,
+      "album": "Trolls",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-092/3-notes.mp3",
+        "5notes": "/audio/midi/song-092/5-notes.mp3",
+        "10notes": "/audio/midi/song-092/10-notes.mp3",
+        "15notes": "/audio/midi/song-092/15-notes.mp3",
+        "20notes": "/audio/midi/song-092/20-notes.mp3"
+      },
+      "artistVariations": ["Justin Timberlake", "Timberlake"],
+      "titleVariations": ["Can't Stop the Feeling!", "Can't Stop the Feeling", "Cant Stop the Feeling"]
+    },
+    {
+      "id": "song-093",
+      "artist": "Taylor Swift",
+      "title": "Shake It Off",
+      "year": 2014,
+      "album": "1989",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-093/3-notes.mp3",
+        "5notes": "/audio/midi/song-093/5-notes.mp3",
+        "10notes": "/audio/midi/song-093/10-notes.mp3",
+        "15notes": "/audio/midi/song-093/15-notes.mp3",
+        "20notes": "/audio/midi/song-093/20-notes.mp3"
+      },
+      "artistVariations": ["Taylor Swift", "T Swift", "Swift"],
+      "titleVariations": ["Shake It Off"]
+    },
+    {
+      "id": "song-094",
+      "artist": "Taylor Swift",
+      "title": "Blank Space",
+      "year": 2014,
+      "album": "1989",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-094/3-notes.mp3",
+        "5notes": "/audio/midi/song-094/5-notes.mp3",
+        "10notes": "/audio/midi/song-094/10-notes.mp3",
+        "15notes": "/audio/midi/song-094/15-notes.mp3",
+        "20notes": "/audio/midi/song-094/20-notes.mp3"
+      },
+      "artistVariations": ["Taylor Swift", "T Swift", "Swift"],
+      "titleVariations": ["Blank Space"]
+    },
+    {
+      "id": "song-095",
+      "artist": "Ariana Grande",
+      "title": "7 rings",
+      "year": 2019,
+      "album": "Thank U, Next",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-095/3-notes.mp3",
+        "5notes": "/audio/midi/song-095/5-notes.mp3",
+        "10notes": "/audio/midi/song-095/10-notes.mp3",
+        "15notes": "/audio/midi/song-095/15-notes.mp3",
+        "20notes": "/audio/midi/song-095/20-notes.mp3"
+      },
+      "artistVariations": ["Ariana Grande", "Grande"],
+      "titleVariations": ["7 rings", "Seven Rings"]
+    },
+    {
+      "id": "song-096",
+      "artist": "Ariana Grande",
+      "title": "Side to Side",
+      "year": 2016,
+      "album": "Dangerous Woman",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-096/3-notes.mp3",
+        "5notes": "/audio/midi/song-096/5-notes.mp3",
+        "10notes": "/audio/midi/song-096/10-notes.mp3",
+        "15notes": "/audio/midi/song-096/15-notes.mp3",
+        "20notes": "/audio/midi/song-096/20-notes.mp3"
+      },
+      "artistVariations": ["Ariana Grande", "Grande", "Nicki Minaj"],
+      "titleVariations": ["Side to Side"]
+    },
+    {
+      "id": "song-097",
+      "artist": "Mark Ronson",
+      "title": "Uptown Funk",
+      "year": 2014,
+      "album": "Uptown Special",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-097/3-notes.mp3",
+        "5notes": "/audio/midi/song-097/5-notes.mp3",
+        "10notes": "/audio/midi/song-097/10-notes.mp3",
+        "15notes": "/audio/midi/song-097/15-notes.mp3",
+        "20notes": "/audio/midi/song-097/20-notes.mp3"
+      },
+      "artistVariations": ["Mark Ronson", "Ronson", "Bruno Mars"],
+      "titleVariations": ["Uptown Funk"]
+    },
+    {
+      "id": "song-098",
+      "artist": "Juice WRLD",
+      "title": "Lucid Dreams",
+      "year": 2018,
+      "album": "Goodbye & Good Riddance",
+      "genre": "Hip-Hop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-098/3-notes.mp3",
+        "5notes": "/audio/midi/song-098/5-notes.mp3",
+        "10notes": "/audio/midi/song-098/10-notes.mp3",
+        "15notes": "/audio/midi/song-098/15-notes.mp3",
+        "20notes": "/audio/midi/song-098/20-notes.mp3"
+      },
+      "artistVariations": ["Juice WRLD", "Juice World"],
+      "titleVariations": ["Lucid Dreams"]
+    },
+    {
+      "id": "song-099",
+      "artist": "Calvin Harris",
+      "title": "Summer",
+      "year": 2014,
+      "album": "Motion",
+      "genre": "Electronic",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-099/3-notes.mp3",
+        "5notes": "/audio/midi/song-099/5-notes.mp3",
+        "10notes": "/audio/midi/song-099/10-notes.mp3",
+        "15notes": "/audio/midi/song-099/15-notes.mp3",
+        "20notes": "/audio/midi/song-099/20-notes.mp3"
+      },
+      "artistVariations": ["Calvin Harris", "Harris"],
+      "titleVariations": ["Summer"]
+    },
+    {
+      "id": "song-100",
+      "artist": "Dua Lipa",
+      "title": "New Rules",
+      "year": 2017,
+      "album": "Dua Lipa",
+      "genre": "Pop",
+      "audioFiles": {
+        "3notes": "/audio/midi/song-100/3-notes.mp3",
+        "5notes": "/audio/midi/song-100/5-notes.mp3",
+        "10notes": "/audio/midi/song-100/10-notes.mp3",
+        "15notes": "/audio/midi/song-100/15-notes.mp3",
+        "20notes": "/audio/midi/song-100/20-notes.mp3"
+      },
+      "artistVariations": ["Dua Lipa", "Lipa"],
+      "titleVariations": ["New Rules"]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+.answer-feedback {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.options-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 600px) {
+  .options-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.option-button.feedback {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1.5rem 1rem;
+  font-size: 0.95rem;
+  text-align: left;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: default;
+}
+
+.option-button.feedback.correct {
+  background-color: #f0fdf4;
+  border-color: #22c55e;
+  border-width: 2px;
+}
+
+.option-button.feedback.incorrect {
+  background-color: #fef2f2;
+  border-color: #ef4444;
+  border-width: 2px;
+}
+
+.checkmark {
+  color: #22c55e;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.crossmark {
+  color: #ef4444;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.feedback-message {
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  border: 1px solid #e5e7eb;
+  background: white;
+}
+
+.feedback-message.correct {
+  background-color: #f0fdf4;
+  border-color: #22c55e;
+}
+
+.feedback-message.incorrect {
+  background-color: #fef2f2;
+  border-color: #ef4444;
+}
+
+.feedback-icon {
+  display: none;
+}
+
+.feedback-text {
+  flex: 1;
+}
+
+.feedback-text h3 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.explanation {
+  margin: 0;
+  line-height: 1.6;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.next-button {
+  background: white;
+  color: #1f2937;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 0.875rem 2rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: 50px;
+  min-width: 200px;
+}
+
+.next-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-color: #9ca3af;
+}
+
+.next-button:active {
+  transform: translateY(0);
+}
