@@ -157,7 +157,7 @@
           ],
           "correctAnswer": "Taylor Swift",
           "explanation": "Taylor Swift achieved this historic feat when her album 'Midnights' debuted at #1 in October 2022, making her the first artist ever to have their first seven studio albums all debut at the top of the Billboard 200 chart.",
-          "used": false
+          "used": true
         },
         {
           "id": "popmusic_13",
@@ -365,7 +365,7 @@
           ],
           "correctAnswer": "Taylor Swift",
           "explanation": "Taylor Swift achieved this historic milestone when 'Midnights' debuted at #1 in October 2022, making her the first artist ever to have their first seven studio albums all debut at the top of the Billboard 200 chart.",
-          "used": false
+          "used": true
         },
         {
           "id": "popmusic_29",
@@ -872,7 +872,7 @@
           ],
           "correctAnswer": "Taylor Swift",
           "explanation": "Taylor Swift achieved this unprecedented milestone when her album 'Midnights' debuted at #1 in 2022, making her the first artist in Billboard history to have their first seven studio albums all debut at the top of the chart. This streak began with 'Fearless' in 2008 and continued through 2022.",
-          "used": false
+          "used": true
         },
         {
           "id": "popmusic_68",
@@ -1593,7 +1593,7 @@
           ],
           "correctAnswer": "Aurora Borealis",
           "explanation": "The Aurora Borealis (Northern Lights) occurs when charged particles from solar wind collide with gases in Earth's atmosphere after being guided by our planet's magnetic field toward the polar regions.",
-          "used": false
+          "used": true
         },
         {
           "id": "general_23",
@@ -1775,7 +1775,7 @@
           ],
           "correctAnswer": "Ice has a lower density than liquid water",
           "explanation": "When water freezes, its molecules form a crystalline structure that takes up more space than liquid water, making ice less dense and causing it to float.",
-          "used": false
+          "used": true
         },
         {
           "id": "general_37",
@@ -2113,7 +2113,7 @@
           ],
           "correctAnswer": "Aurora Borealis",
           "explanation": "The Aurora Borealis (Northern Lights) occurs when solar wind particles collide with Earth's magnetosphere, causing atmospheric gases to emit light in beautiful displays near the poles.",
-          "used": false
+          "used": true
         },
         {
           "id": "general_63",
@@ -2243,7 +2243,7 @@
           ],
           "correctAnswer": "Aurora Borealis",
           "explanation": "Aurora Borealis (Northern Lights) and Aurora Australis (Southern Lights) are created when solar wind particles collide with gases in Earth's atmosphere, guided by our planet's magnetic field lines toward the poles.",
-          "used": false
+          "used": true
         },
         {
           "id": "general_73",
@@ -2282,7 +2282,7 @@
           ],
           "correctAnswer": "Surface tension in water droplets",
           "explanation": "Both soap bubbles and water droplets form spherical shapes due to surface tension, which minimizes surface area to reduce energy, creating the most stable configuration.",
-          "used": false
+          "used": true
         },
         {
           "id": "general_76",
@@ -2451,7 +2451,7 @@
           ],
           "correctAnswer": "France",
           "explanation": "France has 12 time zones due to its overseas territories and departments scattered across the globe, including French Polynesia, New Caledonia, and French Guiana. Russia has 11 time zones, making it second despite being the largest country by land area.",
-          "used": false
+          "used": true
         },
         {
           "id": "general_89",
@@ -2677,7 +2677,7 @@
           ],
           "correctAnswer": "The Compton's Cafeteria Riot settlement",
           "explanation": "The 1966 Compton's Cafeteria Riot in San Francisco's Tenderloin district led to the first known civil rights victory for transgender people in the US, resulting in police policy changes and the hiring of the first transgender police liaison.",
-          "used": false
+          "used": true
         },
         {
           "id": "gayhistory_6",
@@ -3015,7 +3015,7 @@
           ],
           "correctAnswer": "ONE, Inc.",
           "explanation": "ONE, Inc. was founded in 1952 (not 1950 as stated - that was when the Mattachine Society began) and published ONE Magazine, the first openly gay publication in the U.S., fighting legal battles for the right to distribute pro-gay content through the mail.",
-          "used": false
+          "used": true
         },
         {
           "id": "gayhistory_32",
@@ -4333,7 +4333,7 @@
           ],
           "correctAnswer": "Ethiopia",
           "explanation": "Ethiopia's Lalibela contains 11 medieval monolithic churches carved below ground level from solid volcanic rock, representing a New Jerusalem and serving as a major pilgrimage site for Ethiopian Orthodox Christians.",
-          "used": false
+          "used": true
         },
         {
           "id": "geography_33",
@@ -4411,7 +4411,7 @@
           ],
           "correctAnswer": "Yemen",
           "explanation": "Socotra Island belongs to Yemen and is located in the Arabian Sea off the coast of the Horn of Africa. The isolated archipelago is famous for its unique endemic species, including the distinctive umbrella-shaped dragon's blood trees that grow nowhere else on Earth.",
-          "used": false
+          "used": true
         },
         {
           "id": "geography_39",
@@ -4879,7 +4879,7 @@
           ],
           "correctAnswer": "Bolivia",
           "explanation": "Bolivia's Salar de Uyuni is the world's largest salt flat at over 4,000 square miles, and during rainy season it becomes covered with a thin layer of water that perfectly reflects the sky, creating a stunning mirror effect.",
-          "used": false
+          "used": true
         },
         {
           "id": "geography_75",
@@ -5048,7 +5048,7 @@
           ],
           "correctAnswer": "Bolivia",
           "explanation": "Salar de Uyuni is located in southwest Bolivia and covers over 4,000 square miles, making it the world's largest salt flat. During the rainy season, a thin layer of water transforms it into the world's largest mirror.",
-          "used": false
+          "used": true
         },
         {
           "id": "geography_88",
@@ -5204,7 +5204,7 @@
           ],
           "correctAnswer": "Bolivia",
           "explanation": "Salar de Uyuni in Bolivia is the world's largest salt flat at over 4,000 square miles, and during rainy season it becomes covered with a thin layer of water that creates a perfect mirror effect reflecting the sky.",
-          "used": false
+          "used": true
         },
         {
           "id": "geography_100",
@@ -5651,7 +5651,7 @@
           ],
           "correctAnswer": "Imu",
           "explanation": "Imu is the traditional Hawaiian earth oven method where food is wrapped in ti or banana leaves and cooked underground with hot volcanic rocks and coals, creating incredibly tender and flavorful results through slow, moist heat cooking.",
-          "used": false
+          "used": true
         },
         {
           "id": "cooking_34",
@@ -6184,7 +6184,7 @@
           ],
           "correctAnswer": "Velouté",
           "explanation": "Velouté is one of the five French mother sauces, made with a blonde (lightly cooked) roux and clear stock, serving as the foundation for many white sauces. Béchamel uses milk instead of stock, while Espagnole uses brown roux and brown stock.",
-          "used": false
+          "used": true
         },
         {
           "id": "cooking_75",
@@ -6327,7 +6327,7 @@
           ],
           "correctAnswer": "Imu",
           "explanation": "The imu is a traditional Hawaiian earth oven where food is cooked underground using heated volcanic rocks, most famously used for preparing kalua pig at luaus. While similar techniques exist worldwide, the imu is specifically Hawaiian and remains an important part of Polynesian food culture.",
-          "used": false
+          "used": true
         },
         {
           "id": "cooking_86",
@@ -6813,7 +6813,7 @@
           ],
           "correctAnswer": "Walking Palm (Socratea exorrhiza)",
           "explanation": "The Walking Palm can slowly 'move' up to 20 meters over its lifetime by growing new stilt roots toward better light conditions while abandoning old roots, effectively allowing the tree to relocate itself within the rainforest.",
-          "used": false
+          "used": true
         },
         {
           "id": "nature_23",
@@ -7138,7 +7138,7 @@
           ],
           "correctAnswer": "It sprays a boiling hot chemical mixture from its abdomen",
           "explanation": "Bombardier beetles have specialized glands that mix hydrogen peroxide and hydroquinone with enzymes, creating an explosive chemical reaction that produces a boiling hot spray reaching 100°C (212°F) to deter predators. This remarkable defense mechanism can be aimed with precision at threatening creatures.",
-          "used": false
+          "used": true
         },
         {
           "id": "nature_48",

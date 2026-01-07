@@ -12,7 +12,7 @@ import HintProgressIndicator from './components/HintProgressIndicator/HintProgre
 import MusicFeedback from './components/MusicFeedback/MusicFeedback';
 
 function App() {
-  const [selectedCategory, setSelectedCategory] = useState(null);
+  const [selectedCategory, setSelectedCategory] = useState('general');
   const [showSettings, setShowSettings] = useState(false);
 
   const triviaGame = useTriviaGame();
@@ -59,18 +59,6 @@ function App() {
       document.removeEventListener('mousedown', handleClickOutside);
     };
   }, [showSettings]);
-
-  // Show category selector if no category selected
-  if (!selectedCategory) {
-    return (
-      <div className="App">
-        <main className="app-main">
-          <h1>Choose a Game Mode</h1>
-          <CategorySelector onSelectCategory={handleCategorySelect} />
-        </main>
-      </div>
-    );
-  }
 
   return (
     <div className="App">
